@@ -1,0 +1,17 @@
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\bin\Debug\net9.0\LifeWithSport.Infrastructure.deps.json
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\bin\Debug\net9.0\LifeWithSport.Infrastructure.runtimeconfig.json
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\bin\Debug\net9.0\LifeWithSport.Infrastructure.dll
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\bin\Debug\net9.0\LifeWithSport.Infrastructure.pdb
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\bin\Debug\net9.0\LifeWithSport.Core.dll
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\bin\Debug\net9.0\LifeWithSport.Core.pdb
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\LifeWithSport.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\LifeWithSport.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\LifeWithSport.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\LifeWithSport.Infrastructure.AssemblyInfo.cs
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\LifeWithSport.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\LifeWith.99BBD817.Up2Date
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\LifeWithSport.Infrastructure.dll
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\refint\LifeWithSport.Infrastructure.dll
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\LifeWithSport.Infrastructure.pdb
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\LifeWithSport.Infrastructure.genruntimeconfig.cache
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Infrastructure\obj\Debug\net9.0\ref\LifeWithSport.Infrastructure.dll

@@ -1,0 +1,744 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>LifeWithSport.Api</name>
+    </assembly>
+    <members>
+        <member name="T:LifeWithSport.Api.Controllers.AuthController">
+            <summary>
+            Controller for authentication operations
+            </summary>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.AuthController.Register(LifeWithSport.Api.DTOs.RegisterUserDto)">
+            <summary>
+            Register a new user
+            </summary>
+            <param name="registerDto">Registration data</param>
+            <returns>Registration result</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.AuthController.Login(LifeWithSport.Api.DTOs.LoginDto)">
+            <summary>
+            Login user
+            </summary>
+            <param name="loginDto">Login credentials</param>
+            <returns>Authentication result</returns>
+        </member>
+        <member name="T:LifeWithSport.Api.Controllers.BookingsController">
+            <summary>
+            Controller for managing facility bookings
+            </summary>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.BookingsController.GetAllBookings">
+            <summary>
+            Get all bookings
+            </summary>
+            <returns>List of all bookings</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.BookingsController.GetBookingsByFacility(System.Int32,System.DateTime,System.DateTime)">
+            <summary>
+            Get bookings by facility within a date range
+            </summary>
+            <param name="facilityId">Facility ID</param>
+            <param name="from">Start date</param>
+            <param name="to">End date</param>
+            <returns>List of bookings for the facility</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.BookingsController.GetBookingsByTeam(System.Int32)">
+            <summary>
+            Get bookings by team
+            </summary>
+            <param name="teamId">Team ID</param>
+            <returns>List of bookings for the team</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.BookingsController.GetBooking(System.Int32)">
+            <summary>
+            Get a specific booking by ID
+            </summary>
+            <param name="id">Booking ID</param>
+            <returns>Booking details</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.BookingsController.CheckBookingConflict(LifeWithSport.Api.DTOs.BookingConflictDto)">
+            <summary>
+            Check for booking conflicts
+            </summary>
+            <param name="conflictDto">Conflict check parameters</param>
+            <returns>True if conflict exists, false otherwise</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.BookingsController.CreateBooking(LifeWithSport.Api.DTOs.CreateBookingDto)">
+            <summary>
+            Create a new booking
+            </summary>
+            <param name="bookingDto">Booking data</param>
+            <returns>Created booking</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.BookingsController.CancelBooking(System.Int32)">
+            <summary>
+            Cancel a booking
+            </summary>
+            <param name="id">Booking ID</param>
+            <returns>No content</returns>
+        </member>
+        <member name="T:LifeWithSport.Api.Controllers.CalloutsController">
+            <summary>
+            Controller for managing callouts and attendance tracking
+            </summary>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.CalloutsController.GetAllCallouts">
+            <summary>
+            Get all callouts
+            </summary>
+            <returns>List of all callouts</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.CalloutsController.GetCalloutsByBooking(System.Int32)">
+            <summary>
+            Get callouts by booking
+            </summary>
+            <param name="bookingId">Booking ID</param>
+            <returns>List of callouts for the booking</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.CalloutsController.GetCallout(System.Int32)">
+            <summary>
+            Get a specific callout by ID
+            </summary>
+            <param name="id">Callout ID</param>
+            <returns>Callout details</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.CalloutsController.CreateCallout(LifeWithSport.Api.DTOs.CreateCalloutDto)">
+            <summary>
+            Create a new callout
+            </summary>
+            <param name="calloutDto">Callout data</param>
+            <returns>Created callout</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.CalloutsController.UpdateCallout(System.Int32,LifeWithSport.Api.DTOs.CalloutDto)">
+            <summary>
+            Update an existing callout
+            </summary>
+            <param name="id">Callout ID</param>
+            <param name="calloutDto">Updated callout data</param>
+            <returns>No content</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.CalloutsController.SendCallout(System.Int32)">
+            <summary>
+            Send a callout (update sent timestamp)
+            </summary>
+            <param name="id">Callout ID</param>
+            <returns>No content</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.CalloutsController.RecordAttendance(LifeWithSport.Api.DTOs.CalloutRsvpDto)">
+            <summary>
+            Record attendance response (RSVP)
+            </summary>
+            <param name="rsvpDto">RSVP data</param>
+            <returns>No content</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.CalloutsController.DeleteCallout(System.Int32)">
+            <summary>
+            Delete a callout
+            </summary>
+            <param name="id">Callout ID</param>
+            <returns>No content</returns>
+        </member>
+        <member name="T:LifeWithSport.Api.Controllers.ClubsController">
+            <summary>
+            Controller for managing clubs
+            </summary>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.ClubsController.GetAllClubs">
+            <summary>
+            Get all clubs
+            </summary>
+            <returns>List of clubs</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.ClubsController.GetClub(System.Int32)">
+            <summary>
+            Get a specific club by ID
+            </summary>
+            <param name="id">Club ID</param>
+            <returns>Club details</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.ClubsController.CreateClub(LifeWithSport.Api.DTOs.ClubDto)">
+            <summary>
+            Create a new club
+            </summary>
+            <param name="clubDto">Club data</param>
+            <returns>Created club</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.ClubsController.UpdateClub(System.Int32,LifeWithSport.Api.DTOs.ClubDto)">
+            <summary>
+            Update an existing club
+            </summary>
+            <param name="id">Club ID</param>
+            <param name="clubDto">Updated club data</param>
+            <returns>No content</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.ClubsController.DeleteClub(System.Int32)">
+            <summary>
+            Delete a club
+            </summary>
+            <param name="id">Club ID</param>
+            <returns>No content</returns>
+        </member>
+        <member name="T:LifeWithSport.Api.Controllers.MembershipsController">
+            <summary>
+            Controller for managing memberships
+            </summary>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.MembershipsController.GetAllMemberships">
+            <summary>
+            Get all memberships
+            </summary>
+            <returns>List of all memberships</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.MembershipsController.GetMembershipsByPerson(System.Int32)">
+            <summary>
+            Get memberships by person
+            </summary>
+            <param name="personId">Person ID</param>
+            <returns>List of memberships for the person</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.MembershipsController.GetMembershipsByClub(System.Int32)">
+            <summary>
+            Get memberships by club
+            </summary>
+            <param name="clubId">Club ID</param>
+            <returns>List of memberships for the club</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.MembershipsController.GetMembership(System.Int32)">
+            <summary>
+            Get a specific membership by ID
+            </summary>
+            <param name="id">Membership ID</param>
+            <returns>Membership details</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.MembershipsController.CreateMembership(LifeWithSport.Api.DTOs.CreateMembershipDto)">
+            <summary>
+            Create a new membership
+            </summary>
+            <param name="membershipDto">Membership data</param>
+            <returns>Created membership</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.MembershipsController.UpdateMembership(System.Int32,LifeWithSport.Api.DTOs.MembershipDto)">
+            <summary>
+            Update an existing membership
+            </summary>
+            <param name="id">Membership ID</param>
+            <param name="membershipDto">Updated membership data</param>
+            <returns>No content</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.MembershipsController.UpdateMembershipStatus(System.Int32,LifeWithSport.Api.DTOs.UpdateMembershipStatusDto)">
+            <summary>
+            Update membership payment status
+            </summary>
+            <param name="id">Membership ID</param>
+            <param name="statusDto">Status update data</param>
+            <returns>No content</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.MembershipsController.DeleteMembership(System.Int32)">
+            <summary>
+            Delete a membership
+            </summary>
+            <param name="id">Membership ID</param>
+            <returns>No content</returns>
+        </member>
+        <member name="T:LifeWithSport.Api.Controllers.PeopleController">
+            <summary>
+            Controller for managing people (players, coaches, guardians, etc.)
+            </summary>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.PeopleController.GetAllPeople">
+            <summary>
+            Get all people
+            </summary>
+            <returns>List of people</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.PeopleController.GetPeopleByRole(LifeWithSport.Core.Models.PersonRole)">
+            <summary>
+            Get people by role
+            </summary>
+            <param name="role">Person role (Player, Coach, Guardian, SportManager, Admin)</param>
+            <returns>List of people with the specified role</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.PeopleController.GetPerson(System.Int32)">
+            <summary>
+            Get a specific person by ID
+            </summary>
+            <param name="id">Person ID</param>
+            <returns>Person details</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.PeopleController.CreatePerson(LifeWithSport.Api.DTOs.CreatePersonDto)">
+            <summary>
+            Create a new person
+            </summary>
+            <param name="personDto">Person data</param>
+            <returns>Created person</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.PeopleController.UpdatePerson(System.Int32,LifeWithSport.Api.DTOs.PersonDto)">
+            <summary>
+            Update an existing person
+            </summary>
+            <param name="id">Person ID</param>
+            <param name="personDto">Updated person data</param>
+            <returns>No content</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.PeopleController.UpdatePersonContact(System.Int32,LifeWithSport.Api.DTOs.UpdatePersonContactDto)">
+            <summary>
+            Update person contact information
+            </summary>
+            <param name="id">Person ID</param>
+            <param name="contactDto">Updated contact information</param>
+            <returns>No content</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.PeopleController.DeletePerson(System.Int32)">
+            <summary>
+            Delete a person
+            </summary>
+            <param name="id">Person ID</param>
+            <returns>No content</returns>
+        </member>
+        <member name="T:LifeWithSport.Api.Controllers.TeamsController">
+            <summary>
+            Controller for managing teams
+            </summary>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.TeamsController.GetAllTeams">
+            <summary>
+            Get all teams
+            </summary>
+            <returns>List of teams</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.TeamsController.GetTeamsByAgeGroup(System.Int32)">
+            <summary>
+            Get teams by age group
+            </summary>
+            <param name="ageGroupId">Age group ID</param>
+            <returns>List of teams in the specified age group</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.TeamsController.GetTeam(System.Int32)">
+            <summary>
+            Get a specific team by ID
+            </summary>
+            <param name="id">Team ID</param>
+            <returns>Team details</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.TeamsController.GetTeamMembers(System.Int32)">
+            <summary>
+            Get team members
+            </summary>
+            <param name="id">Team ID</param>
+            <returns>List of team members</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.TeamsController.CreateTeam(LifeWithSport.Api.DTOs.TeamDto)">
+            <summary>
+            Create a new team
+            </summary>
+            <param name="teamDto">Team data</param>
+            <returns>Created team</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.TeamsController.UpdateTeam(System.Int32,LifeWithSport.Api.DTOs.TeamDto)">
+            <summary>
+            Update an existing team
+            </summary>
+            <param name="id">Team ID</param>
+            <param name="teamDto">Updated team data</param>
+            <returns>No content</returns>
+        </member>
+        <member name="M:LifeWithSport.Api.Controllers.TeamsController.DeleteTeam(System.Int32)">
+            <summary>
+            Delete a team
+            </summary>
+            <param name="id">Team ID</param>
+            <returns>No content</returns>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.RegisterUserDto">
+            <summary>
+            DTO for user registration
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.RegisterUserDto.Email">
+            <summary>
+            User's email address (used as username)
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.RegisterUserDto.Password">
+            <summary>
+            User's password
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.RegisterUserDto.Role">
+            <summary>
+            User's role (Admin, Coach, SportManager)
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.LoginDto">
+            <summary>
+            DTO for user login
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.LoginDto.Email">
+            <summary>
+            User's email address
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.LoginDto.Password">
+            <summary>
+            User's password
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.AuthResponseDto">
+            <summary>
+            DTO for authentication response
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.AuthResponseDto.Token">
+            <summary>
+            JWT access token
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.AuthResponseDto.Expiration">
+            <summary>
+            Token expiration date
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.AuthResponseDto.Email">
+            <summary>
+            User email
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.AuthResponseDto.Role">
+            <summary>
+            User role
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.AuthResponseDto.Success">
+            <summary>
+            Success status
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.AuthResponseDto.ErrorMessage">
+            <summary>
+            Error message (if any)
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.BookingDto">
+            <summary>
+            Data Transfer Object for Booking entity
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.BookingDto.Id">
+            <summary>
+            Booking unique identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.BookingDto.FacilityId">
+            <summary>
+            Facility identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.BookingDto.FacilityName">
+            <summary>
+            Facility name
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.BookingDto.TeamId">
+            <summary>
+            Team identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.BookingDto.TeamName">
+            <summary>
+            Team name
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.BookingDto.StartTime">
+            <summary>
+            Booking start time
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.BookingDto.EndTime">
+            <summary>
+            Booking end time
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.BookingDto.CreatedById">
+            <summary>
+            Person who created the booking
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.BookingDto.CreatedByName">
+            <summary>
+            Creator's name
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.BookingDto.DurationHours">
+            <summary>
+            Duration in hours (computed property)
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.CreateBookingDto">
+            <summary>
+            DTO for creating a new booking
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.BookingConflictDto">
+            <summary>
+            DTO for checking booking conflicts
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.CalloutDto">
+            <summary>
+            Data Transfer Object for Callout entity
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.CalloutDto.Id">
+            <summary>
+            Callout unique identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.CalloutDto.BookingId">
+            <summary>
+            Booking identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.CalloutDto.SentAt">
+            <summary>
+            Date and time when the callout was sent
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.CalloutDto.Message">
+            <summary>
+            Callout message
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.CalloutDto.FacilityName">
+            <summary>
+            Facility name
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.CalloutDto.TeamName">
+            <summary>
+            Team name
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.CalloutDto.BookingStartTime">
+            <summary>
+            Booking start time
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.CalloutDto.AttendanceCount">
+            <summary>
+            Number of attendances recorded
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.CreateCalloutDto">
+            <summary>
+            DTO for creating a new callout
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.CalloutRsvpDto">
+            <summary>
+            DTO for RSVP to callout
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.ClubDto">
+            <summary>
+            Data Transfer Object for Club entity
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.ClubDto.Id">
+            <summary>
+            Club unique identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.ClubDto.Name">
+            <summary>
+            Club name (required)
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.ClubDto.Address">
+            <summary>
+            Club address
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.ClubDto.ContactEmail">
+            <summary>
+            Contact email address
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.ClubDto.PhoneNumber">
+            <summary>
+            Phone number
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.ClubDto.SportsCount">
+            <summary>
+            Number of sports in the club
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.MembershipDto">
+            <summary>
+            Data Transfer Object for Membership entity
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.MembershipDto.Id">
+            <summary>
+            Membership unique identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.MembershipDto.PersonId">
+            <summary>
+            Person identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.MembershipDto.PersonName">
+            <summary>
+            Person's full name
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.MembershipDto.ClubId">
+            <summary>
+            Club identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.MembershipDto.ClubName">
+            <summary>
+            Club name
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.MembershipDto.Amount">
+            <summary>
+            Membership fee amount
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.MembershipDto.DueDate">
+            <summary>
+            Payment due date
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.MembershipDto.PaymentStatus">
+            <summary>
+            Payment status
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.MembershipDto.DaysUntilDue">
+            <summary>
+            Days until due date (computed property)
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.CreateMembershipDto">
+            <summary>
+            DTO for creating a new membership
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.UpdateMembershipStatusDto">
+            <summary>
+            DTO for updating membership payment status
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.PersonDto">
+            <summary>
+            Data Transfer Object for Person entity
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.PersonDto.Id">
+            <summary>
+            Person unique identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.PersonDto.FirstName">
+            <summary>
+            Person's first name (required)
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.PersonDto.LastName">
+            <summary>
+            Person's last name (required)
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.PersonDto.BirthYear">
+            <summary>
+            Person's birth year
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.PersonDto.Address">
+            <summary>
+            Person's address
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.PersonDto.Allergies">
+            <summary>
+            Allergies information
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.PersonDto.Email">
+            <summary>
+            Email address
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.PersonDto.Phone">
+            <summary>
+            Phone number
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.PersonDto.Role">
+            <summary>
+            Person's role in the system
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.PersonDto.FullName">
+            <summary>
+            Full name (computed property)
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.CreatePersonDto">
+            <summary>
+            DTO for creating a new person
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.UpdatePersonContactDto">
+            <summary>
+            DTO for updating person contact information
+            </summary>
+        </member>
+        <member name="T:LifeWithSport.Api.DTOs.TeamDto">
+            <summary>
+            Data Transfer Object for Team entity
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.TeamDto.Id">
+            <summary>
+            Team unique identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.TeamDto.Name">
+            <summary>
+            Team name (required)
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.TeamDto.Type">
+            <summary>
+            Team type (e.g., "A-Lag", "Junior")
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.TeamDto.AgeGroupId">
+            <summary>
+            Age group identifier
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.TeamDto.AgeGroupName">
+            <summary>
+            Age group name
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.TeamDto.SportName">
+            <summary>
+            Sport name
+            </summary>
+        </member>
+        <member name="P:LifeWithSport.Api.DTOs.TeamDto.MemberCount">
+            <summary>
+            Number of team members
+            </summary>
+        </member>
+    </members>
+</doc>

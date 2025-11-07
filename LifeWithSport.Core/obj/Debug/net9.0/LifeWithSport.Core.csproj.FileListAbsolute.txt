@@ -1,0 +1,11 @@
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\bin\Debug\net9.0\LifeWithSport.Core.deps.json
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\bin\Debug\net9.0\LifeWithSport.Core.dll
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\bin\Debug\net9.0\LifeWithSport.Core.pdb
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\obj\Debug\net9.0\LifeWithSport.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\obj\Debug\net9.0\LifeWithSport.Core.AssemblyInfoInputs.cache
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\obj\Debug\net9.0\LifeWithSport.Core.AssemblyInfo.cs
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\obj\Debug\net9.0\LifeWithSport.Core.csproj.CoreCompileInputs.cache
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\obj\Debug\net9.0\LifeWithSport.Core.dll
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\obj\Debug\net9.0\refint\LifeWithSport.Core.dll
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\obj\Debug\net9.0\LifeWithSport.Core.pdb
+C:\Users\dimai\OneDrive\Desktop\Teknikfordjupning\LifeWithSport\LifeWithSport.Core\obj\Debug\net9.0\ref\LifeWithSport.Core.dll
